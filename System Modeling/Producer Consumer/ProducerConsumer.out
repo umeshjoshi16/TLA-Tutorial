@@ -1,0 +1,148 @@
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 37 and seed 6661076108863457007 with 4 workers on 8 cores with 3593MB heap and 64MB offheap memory [pid: 6216] (Windows 11 10.0 amd64, Oracle Corporation 21.0.12.1 64bit, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file E:\DS\TLA+\TLA+ Fundamentals\System Modeling\Producer Consumer\ProducerConsumer.tla (file:/e:/DS/TLA+/TLA+%20Fundamentals/System%20Modeling/Producer%20Consumer/ProducerConsumer.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-11818707360349349094\Naturals.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-11818707360349349094\Sequences.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-11818707360349349094\_TLCTrace.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-11818707360349349094\TLC.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-11818707360349349094\TLCExt.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-11818707360349349094\FiniteSets.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-11818707360349349094\Integers.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module ProducerConsumer
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module ProducerConsumer
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-12-21 13:21:49)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2026-12-21 13:21:49.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2193:0 @!@!@
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.6E-16
+@!@!@ENDMSG 2193 @!@!@
+@!@!@STARTMSG 2201:0 @!@!@
+The coverage statistics at 2026-12-21 13:21:49 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
+@!@!@ENDMSG 2201 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<buffer line 8, col 11 to line 8, col 16 of module ProducerConsumer>: 40
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<consumed line 8, col 29 to line 8, col 36 of module ProducerConsumer>: 4
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<produced line 8, col 19 to line 8, col 26 of module ProducerConsumer>: 3
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2773:0 @!@!@
+<Init line 14, col 1 to line 14, col 4 of module ProducerConsumer>: 1:1
+@!@!@ENDMSG 2773 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 15, col 5 to line 17, col 19 of module ProducerConsumer: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<Producer line 19, col 1 to line 19, col 8 of module ProducerConsumer>: 39:54
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 20, col 8 to line 20, col 29 of module ProducerConsumer: 18
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 20, col 8 to line 20, col 18 of module ProducerConsumer: 58
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 20, col 22 to line 20, col 29 of module ProducerConsumer: 58
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 21, col 8 to line 21, col 19 of module ProducerConsumer: 18
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 21, col 8 to line 21, col 15 of module ProducerConsumer: 31
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 23, col 9 to line 25, col 31 of module ProducerConsumer: 54
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 22, col 20 to line 22, col 24 of module ProducerConsumer: 18
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<Consumer line 27, col 1 to line 27, col 8 of module ProducerConsumer>: 18:54
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 28, col 8 to line 28, col 22 of module ProducerConsumer: 54
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 28, col 8 to line 28, col 18 of module ProducerConsumer: 58
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 29, col 8 to line 29, col 29 of module ProducerConsumer: 54
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 30, col 8 to line 30, col 31 of module ProducerConsumer: 54
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 31, col 8 to line 31, col 27 of module ProducerConsumer: 54
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<TypeOK line 40, col 1 to line 40, col 6 of module ProducerConsumer>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 41, col 5 to line 43, col 23 of module ProducerConsumer: 58
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<BufferBounded line 45, col 1 to line 45, col 13 of module ProducerConsumer>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 46, col 5 to line 46, col 27 of module ProducerConsumer: 58
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<NoUnderflow line 48, col 1 to line 48, col 11 of module ProducerConsumer>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 49, col 5 to line 49, col 24 of module ProducerConsumer: 58
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<ItemAccounting line 51, col 1 to line 51, col 14 of module ProducerConsumer>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 52, col 5 to line 52, col 37 of module ProducerConsumer: 58
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2202:0 @!@!@
+End of statistics.
+@!@!@ENDMSG 2202 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(7) at 2026-12-21 13:21:49: 109 states generated (14,373 s/min), 58 distinct states found (7,648 ds/min), 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+109 states generated, 58 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 7.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2268:0 @!@!@
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 4 and the 95th percentile is 4).
+@!@!@ENDMSG 2268 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 457ms at (2026-12-21 13:21:49)
+@!@!@ENDMSG 2186 @!@!@
