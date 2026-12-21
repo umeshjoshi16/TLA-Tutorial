@@ -1,0 +1,148 @@
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2026.12.16.022133 (rev: 7c00e6c)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 80 and seed 6959276867536437656 with 4 workers on 8 cores with 3593MB heap and 64MB offheap memory [pid: 23312] (Windows 11 10.0 amd64, Oracle Corporation 21.0.12.1 64bit, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file E:\DS\TLA+\TLA+ Fundamentals\System Modeling\Bounded Buffer System\BoundedBuffer.tla (file:/e:/DS/TLA+/TLA+%20Fundamentals/System%20Modeling/Bounded%20Buffer%20System/BoundedBuffer.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-141523386505048442\Naturals.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-141523386505048442\Sequences.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-141523386505048442\_TLCTrace.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-141523386505048442\TLC.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-141523386505048442\TLCExt.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-141523386505048442\FiniteSets.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file C:\Users\Acer\AppData\Local\Temp\tlc-141523386505048442\Integers.tla (jar:file:/C:/Users/Acer/.vscode/extensions/tlaplus.vscode-ide-2026.12.160234/tools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module BoundedBuffer
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module BoundedBuffer
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-12-21 20:16:11)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2026-12-21 20:16:11.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2193:0 @!@!@
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 4.7E-16
+@!@!@ENDMSG 2193 @!@!@
+@!@!@STARTMSG 2201:0 @!@!@
+The coverage statistics at 2026-12-21 20:16:12 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
+@!@!@ENDMSG 2201 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<buffer line 5, col 11 to line 5, col 16 of module BoundedBuffer>: 40
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<dequeued line 5, col 29 to line 5, col 36 of module BoundedBuffer>: 5
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<enqueued line 5, col 19 to line 5, col 26 of module BoundedBuffer>: 4
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2773:0 @!@!@
+<Init line 9, col 1 to line 9, col 4 of module BoundedBuffer>: 1:1
+@!@!@ENDMSG 2773 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 10, col 5 to line 12, col 18 of module BoundedBuffer: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<Enqueue line 14, col 1 to line 14, col 7 of module BoundedBuffer>: 67:93
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 15, col 8 to line 15, col 29 of module BoundedBuffer: 31
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 15, col 8 to line 15, col 18 of module BoundedBuffer: 98
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 15, col 22 to line 15, col 29 of module BoundedBuffer: 98
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 16, col 8 to line 16, col 19 of module BoundedBuffer: 31
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 16, col 8 to line 16, col 15 of module BoundedBuffer: 44
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 18, col 9 to line 20, col 31 of module BoundedBuffer: 93
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 17, col 20 to line 17, col 24 of module BoundedBuffer: 31
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<Dequeue line 22, col 1 to line 22, col 7 of module BoundedBuffer>: 30:93
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 23, col 8 to line 23, col 22 of module BoundedBuffer: 93
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 23, col 8 to line 23, col 18 of module BoundedBuffer: 98
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 24, col 8 to line 24, col 29 of module BoundedBuffer: 93
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 25, col 8 to line 25, col 31 of module BoundedBuffer: 93
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 26, col 8 to line 26, col 27 of module BoundedBuffer: 93
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<TypeOK line 35, col 1 to line 35, col 6 of module BoundedBuffer>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 36, col 5 to line 38, col 23 of module BoundedBuffer: 98
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<BufferBounded line 40, col 1 to line 40, col 13 of module BoundedBuffer>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 41, col 5 to line 41, col 27 of module BoundedBuffer: 98
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<NoUnderflow line 43, col 1 to line 43, col 11 of module BoundedBuffer>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 44, col 5 to line 44, col 24 of module BoundedBuffer: 98
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<ItemAccounting line 46, col 1 to line 46, col 14 of module BoundedBuffer>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 47, col 5 to line 47, col 37 of module BoundedBuffer: 98
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2202:0 @!@!@
+End of statistics.
+@!@!@ENDMSG 2202 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(9) at 2026-12-21 20:16:12: 187 states generated (15,692 s/min), 98 distinct states found (8,223 ds/min), 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+187 states generated, 98 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 9.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2268:0 @!@!@
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 4 and the 95th percentile is 4).
+@!@!@ENDMSG 2268 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 717ms at (2026-12-21 20:16:12)
+@!@!@ENDMSG 2186 @!@!@
